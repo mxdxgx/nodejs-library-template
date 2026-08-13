@@ -1,12 +1,24 @@
 {
   "compilerOptions": {
-    "target": "es6",
-    "module": "commonjs",
+    "target": "ES2022",
+    "module": "Node16",
+    "moduleResolution": "Node16",
     "declaration": true,
     "declarationMap": true,
     "sourceMap": true,
-    "outDir": "./dist",
-    "strict": false,
-    "esModuleInterop": true
-  }
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "index.ts",
+    "components/**/*.ts",
+    "error/**/*.ts",
+    "interface/**/*.ts",
+    "test/**/*.ts"
+  ],
+  "exclude": ["dist", "coverage", "node_modules"]
 }
